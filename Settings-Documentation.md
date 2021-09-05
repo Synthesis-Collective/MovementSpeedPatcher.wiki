@@ -5,12 +5,12 @@ Type: *object*
     Unchecking this box will disable all settings in this category.
 
   - **Fast Walk Interpolation**  - *float*  
-    - This is the "***fFastWalkInterpolationBetweenWalkAndRun***" Game Setting.  
-      I believe it is associated with how quickly the player transitions between walking and running when using a controller, but this needs verification.    
+    This is the value of the "***fFastWalkInterpolationBetweenWalkAndRun***" Game Setting.  
+    I believe it is associated with how quickly the player transitions between walking and running when using a controller, but this needs verification.    
 
-  - **Jog Interpolation**  - *float*
-    - This is the "***fJogInterpolationBetweenWalkAndRun***" Game Setting.  
-      I believe it is associated with how quickly the player transitions between walking and running when using a controller, but this needs verification.
+  - **Jog Interpolation**  - *float*  
+    This is the value of the "***fJogInterpolationBetweenWalkAndRun***" Game Setting.  
+    I believe it is associated with how quickly the player transitions between walking and running when using a controller, but this needs verification.
 
 # Movement Type Settings
 Type: *array*  
