@@ -18,6 +18,18 @@ Type: *object*
 
 # Movement Type Settings
 Type: *array*  
+  - **Movement Type**  - *FormLink*  
+    This is the most important setting in each category, as it determines which movement type record the values should be applied to.  
+    You can use either the EditorID or FormKey boxes to search for *MOVT (Movement Type)* records, but the EditorID box is much easier to use.
+    - **EditorID**  - *Interactive Search Box*  
+      You can use this to search for the Editor ID of the target record.  
+      Once you find the movement type you want to add, simply click on it to auto-fill the FormLink entry.  
+      ![](https://i.imgur.com/bNDPMpe.png)  
+    - **FormKey**  - *Interactive Search Box*  
+      FormKey entries must use a specific format, where the first 6 characters are the last 6 digits of the target record's Form ID,  
+      followed by a colon and the name of the plugin where the Form ID originates. *(For vanilla movement types, this is always Skyrim.esm or one of the DLC esms)*  
+      Example: `0EF542:Skyrim.esm` -> `NPC_BowDrawn_QuickShot_MT`, which has a form ID of `000EF542` and originates in `Skyrim.esm`  
+      
   - **Movement Speed**  - *object*  
     - **Left** | **Right** | **Forward** | **Back**  - *object*
       - **Walk**  - *float*  
