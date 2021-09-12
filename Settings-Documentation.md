@@ -1,3 +1,7 @@
+**The Settings Menu**  
+![](https://i.imgur.com/ef3Fo5f.png)  
+*You can find documentation on each of the sections below.*
+
 # Game Settings
 Type: *object*  
 
